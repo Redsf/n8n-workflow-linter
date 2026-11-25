@@ -23,7 +23,7 @@ library, so it works in any CI job that has `python` and nothing else.
 ## Install
 
 ```bash
-pip install git+https://github.com/Redsf/n8n-workflow-linter
+pip install git+https://github.com/Redsf/n8n-workflow-linter@v1.0.0
 ```
 
 > Not on PyPI yet, so install from git. The package builds a normal wheel
@@ -254,7 +254,7 @@ GitHub workflow commands, so each one is pinned to its file and line.
 # .pre-commit-config.yaml
 repos:
   - repo: https://github.com/Redsf/n8n-workflow-linter
-    rev: v0.1.0
+    rev: v1.0.0
     hooks:
       - id: n8n-lint
         args: ["--strict"]
@@ -265,7 +265,7 @@ repos:
 It's a normal CLI with a meaningful exit code:
 
 ```bash
-pip install git+https://github.com/Redsf/n8n-workflow-linter
+pip install git+https://github.com/Redsf/n8n-workflow-linter@v1.0.0
 n8n-lint workflows/ --strict
 ```
 

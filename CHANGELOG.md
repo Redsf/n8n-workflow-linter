@@ -4,7 +4,22 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/), and the project aims to follow
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.0] - 2026-11-25
+
+First stable release. The `n8n-lint` CLI flags, the rule IDs, the
+`.n8nlintrc.json` format, the `github` and `json` output formats, and the
+GitHub Action inputs are now a stable interface: a breaking change to any of
+them will require a 2.0.0. The `v1` tag now points at this release, so
+`uses: Redsf/n8n-workflow-linter@v1` picks up everything since 0.1.0.
+
+### Release
+
+- Package status raised from Beta to Production/Stable.
+- Pinned install commands (`@v1.0.0`) in the README, and the pre-commit
+  example now uses `rev: v1.0.0`.
+- Terminal demo GIF in the README.
+- CI test job pinned to `ubuntu-24.04`, which still provides Python 3.9;
+  `ubuntu-latest` (26.04) no longer does.
 
 ### Changed
 
