@@ -331,3 +331,7 @@ needs to change. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+⭐ If this saved you time, star the repo and follow [@Redsf](https://github.com/Redsf) for new n8n and AI automation tools.
